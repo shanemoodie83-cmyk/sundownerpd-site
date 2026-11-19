@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Sundowner PD</title>
+<meta name="description" content="How Sundowner PD collects, uses, stores and deletes your personal information.">
+<meta name="theme-color" content="#3b1a4f">
+<meta property="og:title" content="Privacy Policy | Sundowner PD">
+<meta property="og:description" content="How Sundowner PD collects, uses, stores and deletes your personal information.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sundownerpd.com/privacy/">
+<meta property="og:locale" content="en_AU">
+<link rel="canonical" href="https://sundownerpd.com/privacy/">
+<style>
+:root{
+  --plum:#3b1a4f;
+  --plum-2:#5a2a63;
+  --orange:#e0763a;
+  --orange-deep:#b54e1f;
+  --gold:#f2b84b;
+  --sun:#ffd27a;
+  --cream:#fff7ef;
+  --cream-2:#f8ece0;
+  --ink:#2e1240;
+  --ink-soft:#4a2a58;
+  --white:#fff;
+  --line:rgba(46,18,64,.14);
+  --focus:#f2b84b;
+  --sunset:linear-gradient(180deg,#2e1240 0%,#5a2a63 40%,#a84a5c 70%,#e0763a 92%,#f2a25a 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--ink);
+  line-height:1.65;
+  background:var(--cream);
+}
+:focus-visible{
+  outline:3px solid var(--focus);
+  outline-offset:3px;
+}
+.skip{
+  position:absolute;left:12px;top:-48px;z-index:100;
+  background:var(--white);color:var(--plum);padding:8px 14px;border-radius:8px;font-weight:600;
+}
+.skip:focus{top:12px}
+.site-header{
+  background:rgba(46,18,64,.94);
+  color:var(--white);
+  position:sticky;top:0;z-index:20;
+  backdrop-filter:saturate(1.2) blur(8px);
+}
+.header-inner{
+  max-width:1100px;margin:0 auto;padding:12px 20px;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;
+}
+.header-wordmark{
+  font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.2rem;
+  color:var(--white);text-decoration:none;letter-spacing:.01em;
+}
+.site-nav{display:flex;flex-wrap:wrap;gap:8px 16px}
+.site-nav a{
+  color:#ffd9b8;text-decoration:none;font-size:.95rem;font-weight:600;
+  padding:6px 0;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--white);text-decoration:underline}
+.hero{
+  background:var(--sunset);background-attachment:fixed;
+  color:var(--white);text-align:center;
+  padding:72px 24px 80px;
+}
+.sun{
+  width:120px;height:60px;border-radius:120px 120px 0 0;margin:0 auto 22px;
+  background:radial-gradient(circle at 50% 100%,#ffd27a 0,#f2a25a 60%,#e0763a 100%);
+  box-shadow:0 0 60px rgba(242,162,90,.55);
+}
+.wordmark{
+  font-family:Georgia,"Times New Roman",serif;font-weight:700;
+  font-size:clamp(2.4rem,7vw,4rem);margin:0 0 6px;letter-spacing:.01em;color:var(--white);
+}
+.tagline{
+  font-family:Georgia,"Times New Roman",serif;font-style:italic;
+  font-size:clamp(1.15rem,2.6vw,1.5rem);color:#ffd9b8;margin:0 0 22px;
+}
+.badge{
+  display:inline-block;background:var(--orange);color:var(--white);
+  font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  padding:8px 18px;border-radius:999px;margin-bottom:22px;
+}
+.lead{font-size:clamp(1.05rem,2.4vw,1.25rem);max-width:640px;margin:0 auto 12px}
+.sub{max-width:600px;margin:0 auto 28px;opacity:.92}
+.btn{
+  display:inline-block;background:var(--white);color:var(--plum);
+  font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;
+  border:2px solid var(--white);
+}
+.btn:hover{background:transparent;color:var(--white)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section.band{padding:72px 0}
+section.band h2{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 8px;color:var(--plum);text-align:center;
+}
+.section-intro{text-align:center;max-width:640px;margin:0 auto 36px;color:var(--ink-soft)}
+.steps{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;list-style:none;padding:0;margin:0;
+}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px 22px;
+}
+.step-num{
+  display:inline-block;min-width:2rem;height:2rem;line-height:2rem;text-align:center;
+  border-radius:999px;background:var(--plum);color:var(--white);font-weight:700;font-size:.9rem;margin-bottom:10px;
+}
+.step h3{margin:0 0 8px;font-size:1.15rem;color:var(--plum)}
+.step p{margin:0;color:var(--ink-soft)}
+.features{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:16px;list-style:none;padding:0;margin:0;
+}
+.features li{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 18px 18px 2.4em;position:relative;
+}
+.features li::before{
+  content:"\2713";position:absolute;left:.8em;top:18px;color:var(--orange-deep);font-weight:700;
+}
+.features strong{color:var(--plum)}
+.band-dusk{
+  background:var(--sunset);background-attachment:fixed;color:var(--white);
+}
+.band-dusk h2,.band-dusk .section-intro{color:var(--white)}
+.band-dusk .section-intro{opacity:.92}
+.card-light{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:28px 28px;max-width:760px;margin:0 auto;
+}
+.who p,.privacy p,.stores p{margin:0 0 14px}
+.who p:last-child,.privacy p:last-child,.stores p:last-child{margin-bottom:0}
+.band-alt{background:var(--cream-2)}
+.story-tagline{
+  font-family:Georgia,"Times New Roman",serif;font-style:italic;
+  font-size:clamp(1.1rem,2.4vw,1.35rem);color:var(--plum);text-align:center;
+  margin:0;
+}
+.why p{margin:0 0 14px;color:var(--ink-soft);text-align:center}
+.why p:last-child{margin-bottom:0}
+.faq{max-width:760px;margin:0 auto}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:4px 18px;margin-bottom:10px;
+}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--plum);padding:14px 0;
+}
+.faq details p{margin:0 0 14px;color:var(--ink-soft)}
+.site-footer{
+  background:#2e1240;color:#ffd9b8;text-align:center;
+  padding:28px 20px 36px;font-size:.9rem;
+}
+.site-footer p{margin:0 0 6px}
+.site-footer a{color:var(--white)}
+.visually-hidden{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+.footer-social{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  gap:12px;margin:20px 0 16px;
+}
+.footer-social a{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:999px;
+  color:#fff7ef;background:rgba(255,247,239,.1);
+  border:1px solid rgba(255,247,239,.22);text-decoration:none;
+}
+.footer-social a:hover,.footer-social a:focus-visible{
+  background:rgba(255,247,239,.22);color:#fff;
+}
+.footer-social svg{width:20px;height:20px;fill:currentColor;display:block}
+.footer-email{margin:0}
+.footer-links{margin:0 0 6px}
+.section-intro a,.privacy a,.faq a{color:var(--orange-deep)}
+@media (max-width:900px){
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:620px){
+  .hero{padding:56px 20px 64px}
+  .steps,.features{grid-template-columns:1fr}
+  .site-header{position:static}
+  .header-inner{flex-direction:column;align-items:center;text-align:center}
+  .site-nav{justify-content:center}
+  section.band{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero,.band-dusk{background-attachment:scroll}
+}
+
+.page-hero{background:var(--sunset);color:var(--white);text-align:center;padding:48px 24px 52px}
+.page-hero .sun{width:90px;height:45px;margin-bottom:16px}
+.page-hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,5vw,3rem);margin:0 0 6px}
+.page-hero p{margin:0;color:#ffd9b8;font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.legal{max-width:800px;margin:0 auto;padding:48px 20px 72px}
+.legal h2{font-family:Georgia,"Times New Roman",serif;color:var(--plum);font-size:clamp(1.3rem,2.6vw,1.6rem);margin:2.2em 0 .5em;padding-top:1em;border-top:1px solid var(--line)}
+.legal h2:first-of-type{border-top:0;padding-top:0}
+.legal h3{color:var(--plum);font-size:1.1rem;margin:1.6em 0 .4em}
+.legal p,.legal li{color:var(--ink)}
+.legal a{color:var(--orange-deep)}
+.legal table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1em 0;background:var(--white)}
+.legal th,.legal td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+.legal th{background:var(--cream-2);color:var(--plum)}
+.legal .meta{color:var(--ink-soft);font-size:.95rem}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px 24px;margin:18px 0}
+.panel h2{margin-top:0;padding-top:0;border-top:0}
+.legal ol.steps-list{padding-left:1.4em}
+.legal ol.steps-list li{margin:6px 0}
+.btn-plum{display:inline-block;background:var(--plum);color:var(--white)!important;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;border:2px solid var(--plum)}
+.btn-plum:hover,.btn-plum:focus-visible{background:var(--white);color:var(--plum)!important}
+.footer-links{margin:0 0 6px}
+@media (max-width:620px){.legal table{font-size:.88rem}.legal th,.legal td{padding:7px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="header-wordmark" href="/">Sundowner PD</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/privacy/" aria-current="page">Privacy policy</a>
+      <a href="/delete-account/">Delete your account</a>
+      <a href="mailto:support@sundownerpd.com">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="sun" aria-hidden="true"></div>
+    <h1 id="page-title">Privacy policy</h1>
+    <p>Sundowner PD</p>
+  </section>
+  <article class="legal">
+<p class="meta"><strong>Effective date:</strong> [DD/MM/YYYY]</p>
+
+<p>This policy explains how the Sundowner PD app and website (<a href="https://sundownerpd.com">https://sundownerpd.com</a>) handle your personal information. We have tried to write it in plain English. If anything is unclear, email us at <a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a>.</p>
+<h2>1. Who we are</h2>
+<p>Sundowner PD is run by Michelle Moodie, a sole trader trading as Sundowner PD (ABN 85 122 822 332), based in the Northern Territory, Australia. In this policy, "we", "us" and "our" mean Sundowner PD.</p>
+<ul>
+<li>Email: <a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a></li>
+<li>Website: <a href="https://sundownerpd.com">https://sundownerpd.com</a></li>
+</ul>
+<p>Sundowner PD follows the Australian Privacy Principles in the <em>Privacy Act 1988</em> (Cth).</p>
+<p>Sundowner PD is offered to users in Australia. The app is available only in the Australian App Store and Google Play store.</p>
+<h2>2. The short version</h2>
+<ul>
+<li>Sundowner PD is a personal professional-learning log for teachers. You decide what goes in it.</li>
+<li>Your account, records and kept photos are stored with our database provider, Supabase, in its Sydney (Australia) region.</li>
+<li>The AI draft is optional. It only runs when you ask for it and agree to the AI draft agreement. When it runs, the notes and photos you give it are sent to Anthropic, an AI company, and processed in the United States.</li>
+<li>An AI draft is only a suggestion. Nothing is saved until you review it and choose to save it.</li>
+<li>We do not sell your information. The app has no advertising, and no analytics or advertising trackers.</li>
+<li>You can export your records, delete individual records, or delete your whole account in the app at any time.</li>
+<li>Please do not put students' names or other details that could identify a student into your notes, reflections or photos.</li>
+</ul>
+<h2>3. What we collect</h2>
+<h3>Information you give us</h3>
+<p><strong>Your account</strong></p>
+<ul>
+<li>Your email address and a password. Passwords are handled by our sign-in provider (Supabase Auth) and stored in a hashed form. We cannot see your password.</li>
+<li>A unique account ID, created automatically when you sign up.</li>
+</ul>
+<p><strong>Your profile and registration details</strong></p>
+<ul>
+<li>Display name (required).</li>
+<li>Registration number (required, so it can be printed on your evidence pack).</li>
+<li>Registration board name and registration status (optional).</li>
+<li>Role, career stage, employer or school, sector, and location, such as a town (all optional).</li>
+<li>Your registration cycle start and end dates, and the hours you need for the cycle.</li>
+</ul>
+<p><strong>Your learning records</strong></p>
+<ul>
+<li>For each activity: date, title, description, hours, notes, category, the teacher standards you link, type of evidence, delivery mode and your reflection.</li>
+</ul>
+<p><strong>Photos</strong></p>
+<ul>
+<li>Certificate photos or other evidence photos that you choose to attach to a record. These are stored with your record.</li>
+<li>Photos you give the AI draft, such as a certificate or a page of handwritten notes (see section 5).</li>
+<li>The app does not ask for your device's location, and it does not read location data (EXIF) from your photos.</li>
+</ul>
+<p><strong>Agreement records</strong></p>
+<ul>
+<li>The version of the terms you accepted, and when.</li>
+<li>Whether you accepted or withdrew the AI draft agreement, and when.</li>
+<li>A daily count of how many AI drafts you have asked for. We use it to apply a fair-use limit (currently 20 a day).</li>
+</ul>
+<h3>Information collected automatically</h3>
+<ul>
+<li>The app does not include analytics, advertising, crash-reporting or tracking tools, and it does not collect advertising IDs or your device's location.</li>
+<li>Our hosting and email providers keep technical logs when the app connects to them. These can include IP address, date and time, and request details. They are used to run and secure the service.</li>
+<li>Our own server functions write short log lines, such as whether a request succeeded. When an account is deleted, the log records the account ID and the outcome. We do not write your notes, photos or AI draft text to these logs.</li>
+</ul>
+<h3>Information kept only on your device</h3>
+<ul>
+<li>A copy of your records and settings, so the app works quickly and when you are offline.</li>
+<li>Your sign-in session, protected with your device's secure storage.</li>
+<li>Your personal reminder goal and note, which stay on your device. The app does not currently send notifications.</li>
+</ul>
+<h2>4. How we use your information</h2>
+<p>We use your information to:</p>
+<ul>
+<li>create and secure your account, and send account emails such as email confirmation and password reset</li>
+<li>store, show and sync your learning records, and work out your progress towards your required hours</li>
+<li>build your evidence pack when you ask for it</li>
+<li>produce an AI draft when you ask for one</li>
+<li>apply fair-use limits and protect the service from misuse</li>
+<li>answer your questions and handle privacy requests or complaints</li>
+<li>meet our legal obligations.</li>
+</ul>
+<p>We do not use your information for advertising, and we do not sell or rent it.</p>
+<h2>5. The optional AI draft</h2>
+<p>The AI draft can suggest a title, description, notes and reflection from your typed notes and from a photo of a certificate or of your handwritten notes.</p>
+<ul>
+<li><strong>It only runs when you ask.</strong> Before the first draft, the app shows an AI draft agreement. You can decline it, and you can turn AI drafts off at any time in Settings.</li>
+<li><strong>What is sent:</strong> the notes and fields you typed for that record, and the photos you choose for the draft. Your profile, email address and registration details are not sent, unless they appear in a photo you choose.</li>
+<li><strong>Who processes it:</strong> the request goes through our server function in Sydney to our AI provider, currently Anthropic (Anthropic, PBC), which processes it in the United States.</li>
+<li><strong>How long the AI provider keeps it:</strong> under Anthropic's current commercial terms, API inputs and outputs are not used to train its models, and are automatically deleted from its systems within 30 days. Anthropic may keep them longer where required by law, or (for up to 2 years) if its automated safety systems flag the content as breaching its usage policy.</li>
+<li><strong>You stay in charge.</strong> Each draft is labelled as an AI draft. It may contain mistakes. You review and edit it, and nothing is saved until you choose to save it. The AI draft does not submit anything to a registration body on your behalf.</li>
+<li><strong>Handwritten notes photos</strong> are used for the draft. They are not kept as evidence unless you turn on "Keep this photo as evidence". If you save the record, the tidied text of your notes is saved in the record's Notes field, where you can edit or delete it.</li>
+<li><strong>Changing provider:</strong> we may move AI drafting to a different provider, for example one that processes requests in Australia. If we do, we will update this policy before the change.</li>
+</ul>
+<h2>6. Students and other people</h2>
+<p>Sundowner PD is for your own professional learning. Please do not record students' names, photos of students, or other details that could identify a student or another person. The AI draft is also instructed not to name students. If you notice student information in a record or photo, please edit or delete it.</p>
+<h2>7. Who we share information with</h2>
+<p>We do not sell your personal information. We share it only with service providers who help us run Sundowner PD, and only as needed for them to provide their service to us:</p>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>What it does</th>
+<th>Where data is processed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supabase, Inc.</td>
+<td>Database, sign-in, file storage and server functions</td>
+<td>Your data is stored in Supabase's Sydney, Australia region (hosted on Amazon Web Services). Supabase is a US company, and it and its own subprocessors may access data from other countries to support and secure the service.</td>
+</tr>
+<tr>
+<td>Anthropic, PBC</td>
+<td>AI drafts, only when you ask for one</td>
+<td>United States</td>
+</tr>
+<tr>
+<td>Resend</td>
+<td>Sends account emails, such as sign-up confirmation and password reset. It receives your email address and the email content.</td>
+<td>Our sending region is Tokyo, Japan. Resend is a US company.</td>
+</tr>
+<tr>
+<td>Apple and Google</td>
+<td>Distribute the app through their stores, and will handle payments if paid subscriptions are introduced</td>
+<td>Under Apple's and Google's own privacy policies</td>
+</tr>
+</tbody>
+</table>
+<p>We may also disclose information if the law requires it, or to protect someone's safety, our rights or the security of the service. If Sundowner PD is transferred to another business, such as a company we set up, your information may be transferred to it. It would remain covered by this policy, and we would tell you before it changed.</p>
+<h2>8. Overseas disclosure</h2>
+<p>Your account and records are stored in Australia. However, some information is disclosed to, or may be accessed from, other countries:</p>
+<ul>
+<li>the United States (Anthropic, when you use the AI draft; and Supabase and Resend as US-based companies)</li>
+<li>Japan (Resend's sending region for account emails)</li>
+<li>other countries where our providers' own subprocessors operate.</li>
+</ul>
+<p>We choose providers that publish security and privacy commitments, but overseas laws may not protect your information in the same way as Australian law.</p>
+<h2>9. Subscriptions and payments</h2>
+<p>Sundowner PD does not offer paid subscriptions yet. If we introduce paid subscriptions, you will buy and manage them through the Apple App Store or Google Play. Apple or Google processes the payment. We do not receive your card details. We would receive information about your subscription status, such as whether it is active and when it renews.</p>
+<p><strong>Deleting your Sundowner PD account does not cancel an App Store or Google Play subscription.</strong> Cancel it in your store account first:</p>
+<ul>
+<li><strong>iPhone or iPad:</strong> open Settings, tap your name, tap Subscriptions, then Sundowner PD, then Cancel.</li>
+<li><strong>Android:</strong> open the Play Store, tap your profile picture, then Payments and subscriptions, Subscriptions, Sundowner PD, then Cancel.</li>
+</ul>
+<h2>10. How we protect your information</h2>
+<ul>
+<li>Information is encrypted in transit between the app and our providers (HTTPS/TLS).</li>
+<li>Our database and file storage are encrypted at rest by our provider.</li>
+<li>Each account can only read and change its own records and files. This is enforced on our servers (database row-level security and private storage rules).</li>
+<li>Photos are kept in private storage. The app uses short-lived links (60 seconds) to show them.</li>
+<li>Sign-in needs a confirmed email address and a password of at least 12 characters. The sign-in session on your phone is kept in the device's secure storage.</li>
+</ul>
+<p>No system is completely secure. Please use a strong, unique password and keep your phone locked. If a data breach is likely to cause you serious harm, we will notify you and the Office of the Australian Information Commissioner (OAIC) as the law requires.</p>
+<h2>11. How long we keep your information, and deleting it</h2>
+<ul>
+<li><strong>While your account is open</strong>, we keep your information so the app works.</li>
+<li><strong>Deleting a record:</strong> you can delete individual records and their photos in the app.</li>
+<li><strong>Deleting your account:</strong> in the app, go to <strong>Settings, then Delete my account</strong>. This immediately and permanently deletes your login, profile, learning records, reflections, standards links, AI draft agreement record, usage counts and the files in your private storage, and clears that account's copy on your device. It cannot be undone, so export your evidence pack first if you want a copy.</li>
+<li><strong>If you can't use the app</strong>, follow the steps at <a href="https://sundownerpd.com/delete-account/">https://sundownerpd.com/delete-account/</a>, or email <a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a> from the email address on your account and ask us to delete it. Please don't include your registration number. We will confirm the request is from you, delete the account, and reply within 30 days.</li>
+<li><strong>Backups and logs:</strong> our current database plan does not keep automatic backups. If we turn on backups later, deleted information may stay in a backup for a short time (up to 7 days on our provider's standard paid plan) before it is overwritten. Technical logs kept by our providers are deleted on their own schedules. AI provider retention is described in section 5.</li>
+<li><strong>Records you exported:</strong> we cannot delete copies of an evidence pack that you have saved or shared outside the app.</li>
+</ul>
+<h2>12. Your evidence pack</h2>
+<p>The evidence pack (a PDF of your log and reflections, and a ZIP file of your certificates with an index) is built on your device. You choose where to save it or who to share it with. Once you share it, the recipient's handling of it is outside our control. The pack does not guarantee that a registration body will accept your evidence.</p>
+<h2>13. Accessing and correcting your information</h2>
+<p>You can view and edit most of your information in the app. You can also ask us for a copy of the personal information we hold about you, or ask us to correct it, by emailing <a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a>. We will respond within 30 days. We may need to confirm your identity first.</p>
+<h2>14. Age</h2>
+<p>Sundowner PD is for teachers and other adults aged 18 or over. It is not directed at children. If we learn that someone under 18 has created an account, we will delete it.</p>
+<h2>15. Not a registration service</h2>
+<p>Sundowner PD is a personal record-keeping tool. It is not connected to, approved by or endorsed by any teacher registration board. Using it does not mean that your records meet registration requirements. Always check your registration body's current requirements.</p>
+<h2>16. Complaints</h2>
+<p>If you have a privacy concern or complaint, please email <a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a> first. We will acknowledge it promptly and aim to respond within 30 days.</p>
+<p>If you are not satisfied with our response, you can complain to the Office of the Australian Information Commissioner (OAIC):</p>
+<ul>
+<li>Website: <a href="https://www.oaic.gov.au">https://www.oaic.gov.au</a></li>
+<li>Phone: 1300 363 992</li>
+</ul>
+<h2>17. Changes to this policy</h2>
+<p>We will update this policy when the app or our providers change. We will post the new version at <a href="https://sundownerpd.com/privacy/">https://sundownerpd.com/privacy/</a> with a new effective date. If a change is significant, such as a new AI provider or the start of paid subscriptions, we will also tell you in the app before it takes effect.</p>
+<h2>18. Contact us</h2>
+<p>Sundowner PD (Michelle Moodie, sole trader, ABN 85 122 822 332)
+Northern Territory, Australia
+Email: <a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a></p>
+  </article>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 Sundowner PD &middot; Australia</p>
+  <p>A personal professional-development log for registered teachers.</p>
+  <nav class="footer-social" aria-label="Sundowner PD on social media">
+    <a href="https://www.instagram.com/sundownerpd/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      <span class="visually-hidden">Sundowner PD on Instagram</span>
+    </a>
+    <a href="https://www.tiktok.com/@sundownerpd" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+      <span class="visually-hidden">Sundowner PD on TikTok</span>
+    </a>
+    <a href="https://www.youtube.com/@sundownerpd" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      <span class="visually-hidden">Sundowner PD on YouTube</span>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61596513843941" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      <span class="visually-hidden">Sundowner PD on Facebook</span>
+    </a>
+    <a href="https://x.com/SundownerPD" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+      <span class="visually-hidden">Sundowner PD on X</span>
+    </a>
+    <a href="https://www.linkedin.com/in/sundowner-pd-54aa6744b/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      <span class="visually-hidden">Sundowner PD on LinkedIn</span>
+    </a>
+  </nav>
+  <p class="footer-links"><a href="/privacy/">Privacy policy</a> &middot; <a href="/delete-account/">Delete your account</a></p>
+  <p class="footer-email"><a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a></p>
+</footer>
+</body>
+</html>

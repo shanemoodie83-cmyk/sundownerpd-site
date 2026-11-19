@@ -179,6 +179,8 @@ section.band h2{
 }
 .footer-social svg{width:20px;height:20px;fill:currentColor;display:block}
 .footer-email{margin:0}
+.footer-links{margin:0 0 6px}
+.section-intro a,.privacy a,.faq a{color:var(--orange-deep)}
 @media (max-width:900px){
   .steps{grid-template-columns:repeat(2,1fr)}
 }
@@ -291,10 +293,10 @@ section.band h2{
   <section class="band" id="privacy" aria-labelledby="privacy-heading">
     <div class="wrap">
       <h2 id="privacy-heading">Privacy</h2>
-      <p class="section-intro">A short, accurate summary. The full policy will be published here before the app is listed on the stores.</p>
+      <p class="section-intro">A short summary. Read the full <a href="/privacy/">privacy policy</a>.</p>
       <div class="privacy" style="max-width:760px;margin:0 auto">
-        <p>Your account, PD records and certificate files are stored in Australia, using Supabase in Sydney. There are no ads in the app, and we do not sell your data. You can delete your account in the app.</p>
-        <p>Some supporting services — for example, sending confirmation emails — may be provided by other vendors. We will describe those in the privacy policy, rather than claiming that every part of the service stays in Australia.</p>
+        <p>Your account, PD records and certificate files are stored in Australia, using Supabase in Sydney. There are no ads in the app, and we do not sell your data. You can delete your account in the app, or <a href="/delete-account/">request deletion here</a>.</p>
+        <p>Some services run outside Australia. Account emails are sent by Resend, and the optional AI draft is processed by Anthropic in the United States, only when you ask for a draft. The <a href="/privacy/">privacy policy</a> sets out the details.</p>
         <p>Deleting a Sundowner PD account does not cancel an App Store or Google Play subscription. If you subscribe through a store, you cancel in that store's account settings.</p>
       </div>
     </div>
@@ -334,7 +336,7 @@ section.band h2{
         </details>
         <details>
           <summary>Where is my data stored?</summary>
-          <p>Your account, records and certificate files are stored in Australia, using Supabase in Sydney. Some supporting services, such as sending confirmation emails, may use other vendors. The full privacy policy will set this out before launch.</p>
+          <p>Your account, records and certificate files are stored in Australia, using Supabase in Sydney. Account emails are sent by Resend, and the optional AI draft is processed by Anthropic in the United States. See the <a href="/privacy/">privacy policy</a>.</p>
         </details>
         <details>
           <summary>How much will it cost?</summary>
@@ -381,6 +383,7 @@ section.band h2{
       <span class="visually-hidden">Sundowner PD on LinkedIn</span>
     </a>
   </nav>
+  <p class="footer-links"><a href="/privacy/">Privacy policy</a> &middot; <a href="/delete-account/">Delete your account</a></p>
   <p class="footer-email"><a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a></p>
 </footer>
 </body>
