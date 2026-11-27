@@ -77,6 +77,7 @@ button,a{font:inherit}
 .skip:focus{top:12px}
 
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+main section,[id]{scroll-margin-top:calc(var(--header-h) + 14px)}
 .eyebrow{
   font-family:var(--sans);
   font-weight:600;
@@ -191,6 +192,12 @@ h3{font-size:1.25rem;margin:0 0 8px}
   margin-top:8px;
 }
 .btn-on-plum:hover{background:var(--gold);border-color:var(--gold);color:var(--plum-deep)}
+.cta-mailto-help{
+  margin:16px 0 0;font-size:.92rem;color:rgba(251,247,239,.82);max-width:32em;
+}
+.cta-mailto-help a{color:var(--gold)}
+.cta-inner .cta-mailto-help{margin-left:auto;margin-right:auto}
+.mailto-fallback{margin:12px 0 0;font-size:.92rem;color:var(--ink-soft)}
 
 /* Hero */
 .hero{
@@ -528,37 +535,26 @@ h3{font-size:1.25rem;margin:0 0 8px}
 }
 .founder-photo{
   margin:0;
+  position:relative;
   min-height:460px;
   aspect-ratio:4/5;
   border-radius:var(--radius);
-  border:1px solid rgba(255,247,239,.14);
-  background:
-    radial-gradient(ellipse at 50% 18%, rgba(232,174,69,.22), transparent 45%),
-    linear-gradient(180deg,#2e1a32 0%,#412844 48%,#7a3d3a 100%);
+  border:1px solid rgba(65,40,68,.12);
+  background:var(--plum-deep);
   box-shadow:var(--shadow);
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:40px 28px;
-  color:var(--ivory);
+  overflow:hidden;
+}
+.founder-photo img{
+  width:100%;height:100%;object-fit:cover;object-position:center 18%;
+  display:block;
 }
 .founder-photo-kicker{
+  position:absolute;left:18px;bottom:16px;
   font-size:.7rem;font-weight:600;
   letter-spacing:.16em;text-transform:uppercase;
-  color:var(--gold);margin:0 0 14px;
-}
-.founder-photo-label{
-  margin:0;
-  font-family:var(--serif);
-  font-weight:600;
-  font-variation-settings:"opsz" 28;
-  font-size:clamp(1.35rem,2.2vw,1.7rem);
-  line-height:1.25;
-  letter-spacing:-0.02em;
-  color:var(--ivory);
-  max-width:10em;
+  color:var(--gold);margin:0;
+  background:rgba(46,26,50,.72);
+  padding:6px 10px;border-radius:999px;
 }
 .founder-role{
   font-family:var(--serif);

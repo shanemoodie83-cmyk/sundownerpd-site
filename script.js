@@ -122,6 +122,21 @@
     });
   });
 
+  // mailto links do nothing on some Windows PCs with no mail app set.
+  document.querySelectorAll('a[href^="mailto:"]').forEach((link) => {
+    if (link.closest(".cta-inner") && document.querySelector(".cta-mailto-help")) return;
+    link.addEventListener("click", () => {
+      window.setTimeout(() => {
+        if (document.querySelector(".mailto-fallback")) return;
+        const note = document.createElement("p");
+        note.className = "mailto-fallback";
+        note.setAttribute("role", "status");
+        note.innerHTML = "If your email app doesn’t open, send a message to <a href=\"mailto:support@sundownerpd.com?subject=Founding%20teacher%20spot\">support@sundownerpd.com</a> with the subject “Founding teacher spot”.";
+        link.insertAdjacentElement("afterend", note);
+      }, 600);
+    });
+  });
+
   // Demo videos: play while on screen, unless reduced motion
   const videos = document.querySelectorAll(".demo-frame video");
   if (videos.length) {
