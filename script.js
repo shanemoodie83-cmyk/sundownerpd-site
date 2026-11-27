@@ -50,29 +50,33 @@
   const screens = {
     log: {
       type: "img",
-      src: "/img/phone-evidence-list.png",
-      alt: "Sundowner PD list of two fictional professional learning records, with hours, dates, and an evidence pack button.",
-      caption: "Fictional demo records from an earlier build. A current screenshot will replace this shortly."
+      src: "/img/shots/standards-tags.webp",
+      alt: "Sundowner PD activity form with two fictional professional standards tagged, including Understand how students learn.",
+      caption: "A sample from the app, using fictional teacher data only."
     },
     snap: {
-      type: "placeholder",
-      title: "Snap PD",
-      body: "A screenshot is coming soon: a fictional certificate, the drafted reflection, and the review screen before save."
+      type: "img",
+      src: "/img/shots/snap-review.webp",
+      alt: "Sundowner PD Snap PD review screen for a fictional certificate, with a drafted reflection to check before saving.",
+      caption: "A sample from the app, using fictional teacher data only."
     },
     cycle: {
-      type: "placeholder",
-      title: "Your cycle",
-      body: "A screenshot is coming soon: Home, with the progress ring and a calm behind-pace note, using fictional data only."
+      type: "img",
+      src: "/img/shots/home-progress.webp",
+      alt: "Sundowner PD home screen for a fictional teacher, showing 105 of 100 example hours logged and a certificate expiry reminder.",
+      caption: "A sample from the app, using fictional teacher data only."
     },
     pack: {
-      type: "placeholder",
-      title: "Evidence pack",
-      body: "A screenshot of the export screen is coming soon. Further down the page, you can already see a sample pack for a fictional teacher, Avery Chen."
+      type: "img",
+      src: "/img/shots/pre-export-check.webp",
+      alt: "Sundowner PD home list with a Create evidence pack button, using fictional teacher records.",
+      caption: "A sample from the app, using fictional teacher data only. Further down the page, you can see a sample pack for Avery Chen."
     },
     care: {
-      type: "placeholder",
-      title: "Stay ahead",
-      body: "A screenshot is coming soon: a certificate expiry reminder and a careful-counting warning, using fictional data only."
+      type: "img",
+      src: "/img/shots/home-expiry.webp",
+      alt: "Sundowner PD home screen with a certificate expiry reminder for a fictional teacher who is on track.",
+      caption: "A sample from the app, using fictional teacher data only."
     }
   };
 
@@ -117,6 +121,25 @@
       }
     });
   });
+
+  // Demo videos: play while on screen, unless reduced motion
+  const videos = document.querySelectorAll(".demo-frame video");
+  if (videos.length) {
+    if (reduce) {
+      videos.forEach((v) => { v.pause(); v.currentTime = 0; });
+    } else if ("IntersectionObserver" in window) {
+      const vio = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          const v = e.target;
+          if (e.isIntersecting) v.play().catch(() => {});
+          else v.pause();
+        });
+      }, { threshold: 0.35 });
+      videos.forEach((v) => vio.observe(v));
+    } else {
+      videos.forEach((v) => v.play().catch(() => {}));
+    }
+  }
 
   // Animate ring when visible
   const card = document.querySelector(".ring-card");
