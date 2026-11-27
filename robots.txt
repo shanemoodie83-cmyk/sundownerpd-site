@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /confirmed/
+
+Sitemap: https://sundownerpd.com/sitemap.xml

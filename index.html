@@ -1,390 +1,381 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-AU">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sundowner PD | Learn. Snap. Unwind</title>
-<meta name="description" content="Sundowner PD helps registered teachers log professional development, keep certificates and reflections in one place, and export a tidy evidence pack. Coming soon to the App Store and Google Play.">
-<meta name="theme-color" content="#3b1a4f">
-<meta property="og:title" content="Sundowner PD | Learn. Snap. Unwind">
-<meta property="og:description" content="A simple app for registered teachers to log professional development and keep their evidence in one place. Coming soon.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://sundownerpd.com/">
-<meta property="og:locale" content="en_AU">
-<style>
-:root{
-  --plum:#3b1a4f;
-  --plum-2:#5a2a63;
-  --orange:#e0763a;
-  --orange-deep:#b54e1f;
-  --gold:#f2b84b;
-  --sun:#ffd27a;
-  --cream:#fff7ef;
-  --cream-2:#f8ece0;
-  --ink:#2e1240;
-  --ink-soft:#4a2a58;
-  --white:#fff;
-  --line:rgba(46,18,64,.14);
-  --focus:#f2b84b;
-  --sunset:linear-gradient(180deg,#2e1240 0%,#5a2a63 40%,#a84a5c 70%,#e0763a 92%,#f2a25a 100%);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-html,body{margin:0}
-body{
-  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  color:var(--ink);
-  line-height:1.65;
-  background:var(--cream);
-}
-:focus-visible{
-  outline:3px solid var(--focus);
-  outline-offset:3px;
-}
-.skip{
-  position:absolute;left:12px;top:-48px;z-index:100;
-  background:var(--white);color:var(--plum);padding:8px 14px;border-radius:8px;font-weight:600;
-}
-.skip:focus{top:12px}
-.site-header{
-  background:rgba(46,18,64,.94);
-  color:var(--white);
-  position:sticky;top:0;z-index:20;
-  backdrop-filter:saturate(1.2) blur(8px);
-}
-.header-inner{
-  max-width:1100px;margin:0 auto;padding:12px 20px;
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;
-}
-.header-wordmark{
-  font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.2rem;
-  color:var(--white);text-decoration:none;letter-spacing:.01em;
-}
-.site-nav{display:flex;flex-wrap:wrap;gap:8px 16px}
-.site-nav a{
-  color:#ffd9b8;text-decoration:none;font-size:.95rem;font-weight:600;
-  padding:6px 0;
-}
-.site-nav a:hover,.site-nav a:focus-visible{color:var(--white);text-decoration:underline}
-.hero{
-  background:var(--sunset);background-attachment:fixed;
-  color:var(--white);text-align:center;
-  padding:72px 24px 80px;
-}
-.sun{
-  width:120px;height:60px;border-radius:120px 120px 0 0;margin:0 auto 22px;
-  background:radial-gradient(circle at 50% 100%,#ffd27a 0,#f2a25a 60%,#e0763a 100%);
-  box-shadow:0 0 60px rgba(242,162,90,.55);
-}
-.wordmark{
-  font-family:Georgia,"Times New Roman",serif;font-weight:700;
-  font-size:clamp(2.4rem,7vw,4rem);margin:0 0 6px;letter-spacing:.01em;color:var(--white);
-}
-.tagline{
-  font-family:Georgia,"Times New Roman",serif;font-style:italic;
-  font-size:clamp(1.15rem,2.6vw,1.5rem);color:#ffd9b8;margin:0 0 22px;
-}
-.badge{
-  display:inline-block;background:var(--orange);color:var(--white);
-  font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
-  padding:8px 18px;border-radius:999px;margin-bottom:22px;
-}
-.lead{font-size:clamp(1.05rem,2.4vw,1.25rem);max-width:640px;margin:0 auto 12px}
-.sub{max-width:600px;margin:0 auto 28px;opacity:.92}
-.btn{
-  display:inline-block;background:var(--white);color:var(--plum);
-  font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;
-  border:2px solid var(--white);
-}
-.btn:hover{background:transparent;color:var(--white)}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-section.band{padding:72px 0}
-section.band h2{
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 8px;color:var(--plum);text-align:center;
-}
-.section-intro{text-align:center;max-width:640px;margin:0 auto 36px;color:var(--ink-soft)}
-.steps{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;list-style:none;padding:0;margin:0;
-}
-.step{
-  background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px 22px;
-}
-.step-num{
-  display:inline-block;min-width:2rem;height:2rem;line-height:2rem;text-align:center;
-  border-radius:999px;background:var(--plum);color:var(--white);font-weight:700;font-size:.9rem;margin-bottom:10px;
-}
-.step h3{margin:0 0 8px;font-size:1.15rem;color:var(--plum)}
-.step p{margin:0;color:var(--ink-soft)}
-.features{
-  display:grid;grid-template-columns:repeat(2,1fr);gap:16px;list-style:none;padding:0;margin:0;
-}
-.features li{
-  background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 18px 18px 2.4em;position:relative;
-}
-.features li::before{
-  content:"\2713";position:absolute;left:.8em;top:18px;color:var(--orange-deep);font-weight:700;
-}
-.features strong{color:var(--plum)}
-.band-dusk{
-  background:var(--sunset);background-attachment:fixed;color:var(--white);
-}
-.band-dusk h2,.band-dusk .section-intro{color:var(--white)}
-.band-dusk .section-intro{opacity:.92}
-.card-light{
-  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
-  border-radius:20px;padding:28px 28px;max-width:760px;margin:0 auto;
-}
-.who p,.privacy p,.stores p{margin:0 0 14px}
-.who p:last-child,.privacy p:last-child,.stores p:last-child{margin-bottom:0}
-.band-alt{background:var(--cream-2)}
-.story-tagline{
-  font-family:Georgia,"Times New Roman",serif;font-style:italic;
-  font-size:clamp(1.1rem,2.4vw,1.35rem);color:var(--plum);text-align:center;
-  margin:0;
-}
-.why p{margin:0 0 14px;color:var(--ink-soft);text-align:center}
-.why p:last-child{margin-bottom:0}
-.faq{max-width:760px;margin:0 auto}
-.faq details{
-  background:var(--white);border:1px solid var(--line);border-radius:14px;
-  padding:4px 18px;margin-bottom:10px;
-}
-.faq summary{
-  cursor:pointer;font-weight:700;color:var(--plum);padding:14px 0;
-}
-.faq details p{margin:0 0 14px;color:var(--ink-soft)}
-.site-footer{
-  background:#2e1240;color:#ffd9b8;text-align:center;
-  padding:28px 20px 36px;font-size:.9rem;
-}
-.site-footer p{margin:0 0 6px}
-.site-footer a{color:var(--white)}
-.visually-hidden{
-  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
-  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
-}
-.footer-social{
-  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
-  gap:12px;margin:20px 0 16px;
-}
-.footer-social a{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:44px;height:44px;border-radius:999px;
-  color:#fff7ef;background:rgba(255,247,239,.1);
-  border:1px solid rgba(255,247,239,.22);text-decoration:none;
-}
-.footer-social a:hover,.footer-social a:focus-visible{
-  background:rgba(255,247,239,.22);color:#fff;
-}
-.footer-social svg{width:20px;height:20px;fill:currentColor;display:block}
-.footer-email{margin:0}
-.footer-links{margin:0 0 6px}
-.section-intro a,.privacy a,.faq a{color:var(--orange-deep)}
-@media (max-width:900px){
-  .steps{grid-template-columns:repeat(2,1fr)}
-}
-@media (max-width:620px){
-  .hero{padding:56px 20px 64px}
-  .steps,.features{grid-template-columns:1fr}
-  .site-header{position:static}
-  .header-inner{flex-direction:column;align-items:center;text-align:center}
-  .site-nav{justify-content:center}
-  section.band{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .hero,.band-dusk{background-attachment:scroll}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sundowner PD | Learn. Snap. Unwind.</title>
+  <meta name="description" content="Be one of our first 20 founding teachers and get your first year free. Sundowner PD helps registered teachers log professional development and export a tidy evidence pack.">
+  <meta name="theme-color" content="#412844">
+  <link rel="canonical" href="https://sundownerpd.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/img/favicon-512.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <meta property="og:site_name" content="Sundowner PD">
+  <meta property="og:title" content="Sundowner PD | Learn. Snap. Unwind.">
+  <meta property="og:description" content="Be one of our first 20 founding teachers and get your first year free. A simple PD log for Australian teachers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sundownerpd.com/">
+  <meta property="og:image" content="https://sundownerpd.com/img/og-image-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sundowner PD logo and the tagline Learn. Snap. Unwind. Now inviting Android testers.">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sundowner PD | Learn. Snap. Unwind.">
+  <meta name="twitter:description" content="Be one of our first 20 founding teachers and get your first year free. A simple PD log for Australian teachers.">
+  <meta name="twitter:image" content="https://sundownerpd.com/img/og-image-1200x630.png">
+  <meta name="twitter:image:alt" content="Sundowner PD logo and the tagline Learn. Snap. Unwind. Now inviting Android testers.">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="header-wordmark" href="#top">Sundowner PD</a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="#how-it-works">How it works</a>
-      <a href="#features">Features</a>
-      <a href="#who">Who it's for</a>
-      <a href="#why">Why Sundowner?</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#stores">Coming soon</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-  </div>
-</header>
-<main id="main">
-  <section class="hero" id="top" aria-labelledby="site-name">
-    <div class="sun" aria-hidden="true"></div>
-    <h1 class="wordmark" id="site-name">Sundowner PD</h1>
-    <p class="tagline">Learn. Snap. Unwind.</p>
-    <div class="badge">Coming soon</div>
-    <p class="lead">A simple app for registered teachers to log professional development, keep certificates and reflections in one place, and export a tidy evidence pack when you need it.</p>
-    <p class="sub">Coming soon to the App Store and Google Play. Built first for teachers in the Northern Territory, with other Australian settings planned later.</p>
-  </section>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <section class="band" id="why" aria-labelledby="why-heading">
-    <div class="wrap">
-      <h2 id="why-heading">Why Sundowner?</h2>
-      <div class="why" style="max-width:640px;margin:0 auto">
-        <p>The name nods to Darwin sunsets, and to Michelle's Zimbabwean roots.</p>
-        <p class="story-tagline">Learn. Snap. Unwind.</p>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="/img/logo.png" width="40" height="40" alt="">
+        <span class="brand-word">Sundowner PD</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#demos">See it</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-nav" href="#founding">Claim a founding spot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="site-name">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Built in Darwin, for Australian teachers</p>
+          <h1 class="wordmark" id="site-name">Sundowner PD</h1>
+          <p class="tagline">Learn. Snap. Unwind.</p>
+          <p class="lead">Log your professional development, keep certificates and reflections in one place, and export a tidy evidence pack when you need it.</p>
+          <p class="offer-headline">Be one of our first 20 founding teachers and get your first year free.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:support@sundownerpd.com?subject=Founding%20teacher%20spot&amp;body=Hello%2C%0D%0A%0D%0AI%27d%20like%20to%20claim%20a%20founding%20teacher%20spot.%0D%0A%0D%0AThe%20Gmail%20address%20on%20my%20Android%20phone%20is%3A%20%0D%0A">Claim a founding spot</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <p class="hero-note">Free year starts when Sundowner PD launches on Google Play. Android testing now; iPhone later.</p>
+        </div>
+        <div class="hero-visual" data-reveal>
+          <div class="phone-stage" data-tilt>
+            <figure class="phone">
+              <div class="phone-bezel">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <img src="/img/phone-evidence-list.png" width="452" height="1122" alt="Sundowner PD home list showing two fictional professional learning records, with dates in day-month-year order and buttons to edit, delete or create an evidence pack.">
+              </div>
+            </figure>
+          </div>
+          <p class="shot-caption">From an earlier demo build, with fictional records. We’ll replace this with a current capture before the site goes live.</p>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="band band-alt" id="how-it-works" aria-labelledby="how-heading">
-    <div class="wrap">
-      <h2 id="how-heading">How it works</h2>
-      <p class="section-intro">Four steps, kept together in one personal log.</p>
-      <ol class="steps">
-        <li class="step">
-          <span class="step-num" aria-hidden="true">1</span>
-          <h3>Log</h3>
-          <p>Add a professional development activity and the hours, against the registration cycle you set for yourself.</p>
+      <ul class="trust" data-reveal>
+        <li>
+          <span class="trust-label">Made in Darwin</span>
+          <span class="trust-text">Named for Territory sunsets.</span>
         </li>
-        <li class="step">
-          <span class="step-num" aria-hidden="true">2</span>
-          <h3>Attach</h3>
-          <p>Keep certificates and other evidence with the entry, instead of leaving them in a camera roll or email inbox.</p>
+        <li>
+          <span class="trust-label">Your records stay yours</span>
+          <span class="trust-text">Stored in Australia. No ads, and we don’t sell your data.</span>
         </li>
-        <li class="step">
-          <span class="step-num" aria-hidden="true">3</span>
-          <h3>Reflect</h3>
-          <p>Write your own reflection, or start from an optional AI draft that you review and edit. The draft must not invent hours or participation.</p>
+        <li>
+          <span class="trust-label">You stay in charge</span>
+          <span class="trust-text">A personal log, not a submission service.</span>
         </li>
-        <li class="step">
-          <span class="step-num" aria-hidden="true">4</span>
-          <h3>Export</h3>
-          <p>In one tap, download a PDF of your log and reflections, plus a ZIP of your certificates with an index.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="band" id="features" aria-labelledby="features-heading">
-    <div class="wrap">
-      <h2 id="features-heading">Features</h2>
-      <p class="section-intro">Built as a personal log you control, not as a submission service.</p>
-      <ul class="features">
-        <li><strong>Log activities and hours</strong> in one place, when the session is still fresh.</li>
-        <li><strong>Track your progress</strong> against your own configurable registration cycle and required hours.</li>
-        <li><strong>Attach certificates</strong> and other files to each entry.</li>
-        <li><strong>Optional AI drafts</strong> for a short reflection, which you review and edit before anything is saved. AI stays off until you choose to use it.</li>
-        <li><strong>One-tap evidence pack:</strong> a PDF of your log and reflections, plus a ZIP of your certificates with an index.</li>
-        <li><strong>A professional profile</strong> for your printed record, including details you choose to add.</li>
       </ul>
-    </div>
-  </section>
+    </section>
 
-  <section class="band band-dusk" id="who" aria-labelledby="who-heading">
-    <div class="wrap">
-      <h2 id="who-heading">Who it's for</h2>
-      <p class="section-intro">Registered teachers who want a clear personal record of their professional development.</p>
-      <div class="card-light who">
-        <p>That includes classroom teachers, early childhood teachers, specialist teachers, school leaders, education support staff, and others who keep a PD log.</p>
-        <p>We're starting with teachers in the Northern Territory. Support for other Australian settings is planned later. You set your own cycle and required hours, so the log can follow the requirements you need to meet.</p>
-        <p>Sundowner PD is a personal log and evidence tool. It does not submit records to a registration body, and it does not guarantee that a body will accept your evidence. You remain responsible for checking your registration body's current rules and for the accuracy of what you save, including hours and dates.</p>
+    <section class="section" id="how" aria-labelledby="how-heading">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-heading">Three steps, one personal log.</h2>
+          <p class="section-intro">Kept together so renewal doesn’t turn into a hunt through email, camera rolls and drawers.</p>
+        </header>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Learn</h3>
+            <p>Add a professional development activity and the hours, against the registration cycle you set for yourself.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Snap</h3>
+            <p>Photograph a certificate, or write your own reflection. An optional AI draft stays off until you choose it, and you review every word before anything is saved.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Unwind</h3>
+            <p>In one tap, download a PDF of your log and reflections, plus a ZIP of your certificates with an index.</p>
+          </li>
+        </ol>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="band" id="privacy" aria-labelledby="privacy-heading">
-    <div class="wrap">
-      <h2 id="privacy-heading">Privacy</h2>
-      <p class="section-intro">A short summary. Read the full <a href="/privacy/">privacy policy</a>.</p>
-      <div class="privacy" style="max-width:760px;margin:0 auto">
-        <p>Your account, PD records and certificate files are stored in Australia, using Supabase in Sydney. There are no ads in the app, and we do not sell your data. You can delete your account in the app, or <a href="/delete-account/">request deletion here</a>.</p>
-        <p>Some services run outside Australia. Account emails are sent by Resend, and the optional AI draft is processed by Anthropic in the United States, only when you ask for a draft. The <a href="/privacy/">privacy policy</a> sets out the details.</p>
-        <p>Deleting a Sundowner PD account does not cancel an App Store or Google Play subscription. If you subscribe through a store, you cancel in that store's account settings.</p>
-      </div>
-    </div>
-  </section>
+    <section class="section section-alt" id="features" aria-labelledby="features-heading">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Features</p>
+          <h2 id="features-heading">Built as a personal log you control.</h2>
+          <p class="section-intro">Choose a feature to preview it. A few screenshots are coming soon, and will use fictional data only.</p>
+        </header>
 
-  <section class="band band-alt" id="stores" aria-labelledby="stores-heading">
-    <div class="wrap">
-      <h2 id="stores-heading">Coming soon to the App Store and Google Play</h2>
-      <p class="section-intro">Official store links will be added here once the listings are live.</p>
-      <div class="stores" style="max-width:760px;margin:0 auto;text-align:center">
-        <p>Sundowner PD is being prepared for iPhone and Android. We are not showing store badges yet. When the apps are listed, this page will link to the official App Store and Google Play listings.</p>
-        <p>Pricing coming soon.</p>
+        <div class="tour">
+          <div class="tour-phone-col">
+            <div class="phone-stage tour-stage" id="tour-stage">
+              <figure class="phone" aria-live="polite">
+                <div class="phone-bezel">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="phone-screen" id="tour-screen">
+                    <img id="tour-img" src="/img/phone-evidence-list.png" width="452" height="1122" alt="">
+                    <div class="phone-placeholder" id="tour-placeholder" hidden></div>
+                  </div>
+                </div>
+              </figure>
+            </div>
+          </div>
+          <div class="tour-list" role="tablist" aria-label="Feature previews" id="tour-tabs">
+            <button class="tour-item is-active" role="tab" aria-selected="true" id="tab-log" data-key="log" type="button">
+              <span class="tour-item-kicker">Log</span>
+              <span class="tour-item-title">Hours and activities, while they’re fresh</span>
+              <span class="tour-item-body">Keep each session, its hours and your notes in one place, dated the Australian way.</span>
+            </button>
+            <button class="tour-item" role="tab" aria-selected="false" id="tab-snap" data-key="snap" type="button">
+              <span class="tour-item-kicker">Snap PD</span>
+              <span class="tour-item-title">A drafted reflection you review</span>
+              <span class="tour-item-body">Photograph a certificate or your notes. The draft must not invent hours or participation, and nothing is saved until you say so.</span>
+            </button>
+            <button class="tour-item" role="tab" aria-selected="false" id="tab-cycle" data-key="cycle" type="button">
+              <span class="tour-item-kicker">Your cycle</span>
+              <span class="tour-item-title">Progress against the hours you set</span>
+              <span class="tour-item-body">Track the cycle you configure yourself. A calm note appears if you’re behind pace, and you can hide it for a week.</span>
+            </button>
+            <button class="tour-item" role="tab" aria-selected="false" id="tab-pack" data-key="pack" type="button">
+              <span class="tour-item-kicker">Evidence pack</span>
+              <span class="tour-item-title">A PDF log, plus a ZIP of certificates</span>
+              <span class="tour-item-body">One tap builds the pack, with your teacher details and a standards summary. It does not guarantee that a registration body will accept it.</span>
+            </button>
+            <button class="tour-item" role="tab" aria-selected="false" id="tab-care" data-key="care" type="button">
+              <span class="tour-item-kicker">Stay ahead</span>
+              <span class="tour-item-title">Expiry reminders and careful counting</span>
+              <span class="tour-item-body">See certificates nearing expiry, and get a warning — you can still save — if a day goes over 6 hours, a refresher is repeated, or a title sounds like a staff meeting, camp or sports day.</span>
+            </button>
+          </div>
+        </div>
+        <p class="shot-caption tour-caption" id="tour-caption">Fictional demo records from an earlier build. A current screenshot will replace this shortly.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="band" id="faq" aria-labelledby="faq-heading">
-    <div class="wrap">
-      <h2 id="faq-heading">FAQ</h2>
-      <p class="section-intro">Straight answers to the questions we expect most often.</p>
-      <div class="faq">
-        <details>
-          <summary>When will it be available?</summary>
-          <p>We're preparing the iPhone and Android apps now. We don't have a public launch date yet. Official store links will appear on this page when the listings are live. Coming soon to the App Store and Google Play.</p>
-        </details>
-        <details>
-          <summary>Does this replace my registration body?</summary>
-          <p>No. Sundowner PD is a personal log. It does not submit records for you, and it is not a registration, legal or tax service.</p>
-        </details>
-        <details>
-          <summary>What's in the evidence pack?</summary>
-          <p>A PDF of your log and reflections, plus a ZIP of your certificates with an index. You can keep it and share it yourself. The pack does not guarantee that a registration body will accept your evidence.</p>
-        </details>
-        <details>
-          <summary>What does the optional AI draft do?</summary>
-          <p>It can draft a short reflection from a certificate photo or your notes. You review and edit it before anything is saved. The draft must not invent hours or participation, but you should still check every detail. AI drafts stay off until you choose to use them.</p>
-        </details>
-        <details>
-          <summary>Where is my data stored?</summary>
-          <p>Your account, records and certificate files are stored in Australia, using Supabase in Sydney. Account emails are sent by Resend, and the optional AI draft is processed by Anthropic in the United States. See the <a href="/privacy/">privacy policy</a>.</p>
-        </details>
-        <details>
-          <summary>How much will it cost?</summary>
-          <p>Pricing coming soon.</p>
-        </details>
-        <details>
-          <summary>Is it only for Northern Territory teachers?</summary>
-          <p>We're starting with Territory teachers, with other Australian settings planned later. You set your own cycle and required hours. Always check your own registration body's current requirements.</p>
-        </details>
-        <details>
-          <summary>Can I use it without AI?</summary>
-          <p>Yes. Logging, attachments, reflections you write yourself, progress tracking and the evidence pack work without AI. The draft is optional.</p>
-        </details>
+    <section class="section" id="progress" aria-labelledby="progress-heading">
+      <div class="wrap progress-grid">
+        <div class="progress-copy" data-reveal>
+          <p class="eyebrow">Your cycle, at a glance</p>
+          <h2 id="progress-heading">See how the hours add up.</h2>
+          <p>You set the cycle length and the hours you need. The ring is a demonstration of that idea, not a teacher’s real record.</p>
+        </div>
+        <figure class="ring-card" data-reveal>
+          <svg class="ring" viewBox="0 0 240 240" role="img" aria-labelledby="ring-title ring-desc">
+            <title id="ring-title">Example progress ring</title>
+            <desc id="ring-desc">A demonstration ring showing 62 of 100 example hours. This is not a real teacher’s record.</desc>
+            <circle class="ring-track" cx="120" cy="120" r="92"></circle>
+            <circle class="ring-value" cx="120" cy="120" r="92" pathLength="100"></circle>
+          </svg>
+          <figcaption class="ring-caption">
+            <span class="ring-number"><span id="ring-count">0</span><span class="ring-of"> of 100 hours</span></span>
+            <span class="ring-label">Example cycle</span>
+          </figcaption>
+        </figure>
       </div>
+    </section>
+
+    <section class="section section-alt" id="demos" aria-labelledby="demos-heading">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">See it in motion</p>
+          <h2 id="demos-heading">Short, silent walks through the app.</h2>
+          <p class="section-intro">Demo videos are coming soon. Each will be an 8–12 second silent loop, with captions, captured using fictional data only.</p>
+        </header>
+        <div class="demos">
+          <figure class="demo" data-reveal>
+            <div class="demo-frame">
+              <img src="/img/poster-log-pd.jpg" width="540" height="960" alt="">
+              <div class="demo-needed">
+                <span class="demo-needed-kicker">Demo video coming soon</span>
+                <p>Log PD. An 8–12s silent loop of adding a fictional activity, setting the hours, and saving.</p>
+              </div>
+            </div>
+            <figcaption><strong>Log your PD.</strong> Add hours against the cycle you set.</figcaption>
+          </figure>
+          <figure class="demo" data-reveal>
+            <div class="demo-frame">
+              <img src="/img/poster-snap-pd.jpg" width="540" height="960" alt="">
+              <div class="demo-needed">
+                <span class="demo-needed-kicker">Demo video coming soon</span>
+                <p>Snap PD. Snap a fictional certificate, review the drafted reflection, edit it, then save.</p>
+              </div>
+            </div>
+            <figcaption><strong>Snap PD.</strong> A draft you review, never an automatic save.</figcaption>
+          </figure>
+          <figure class="demo" data-reveal>
+            <div class="demo-frame">
+              <img src="/img/poster-progress.jpg" width="540" height="960" alt="">
+              <div class="demo-needed">
+                <span class="demo-needed-kicker">Demo video coming soon</span>
+                <p>Progress. Home, with the cycle ring, a calm behind-pace note, and fictional hours.</p>
+              </div>
+            </div>
+            <figcaption><strong>Your cycle.</strong> Hours logged, at a glance.</figcaption>
+          </figure>
+          <figure class="demo" data-reveal>
+            <div class="demo-frame">
+              <img src="/img/poster-export.jpg" width="540" height="960" alt="">
+              <div class="demo-needed">
+                <span class="demo-needed-kicker">Demo video coming soon</span>
+                <p>Export. One tap, then the PDF log and certificates ZIP, using fictional teacher details.</p>
+              </div>
+            </div>
+            <figcaption><strong>Evidence pack.</strong> A PDF log, plus a ZIP of certificates.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pack" aria-labelledby="pack-heading">
+      <div class="wrap pack-grid">
+        <div class="pack-copy" data-reveal>
+          <p class="eyebrow">The evidence pack</p>
+          <h2 id="pack-heading">Tidy proof, when renewal comes around.</h2>
+          <p>The pack is a PDF of your log and reflections, plus a ZIP of your certificates with an index. You keep it and share it yourself.</p>
+          <p>The sample on the right is labelled as fictional. It uses a made-up teacher, Avery Chen, and is not a real record.</p>
+          <p class="fineprint">Sundowner PD is a personal log. It does not submit records to a registration body, and it does not guarantee that a body will accept your evidence. Always check your registration body’s current rules.</p>
+        </div>
+        <div class="pack-pages" data-reveal>
+          <figure class="paper">
+            <img src="/img/evidence-pack-page-1.png" width="910" height="1287" alt="Sample evidence pack page one for a fictional teacher, Avery Chen, registration number DEMO-1042, clearly marked as sample data and not a real teacher’s evidence. Dates are in day-month-year order.">
+          </figure>
+          <figure class="paper paper-back">
+            <img src="/img/evidence-pack-page-2.png" width="910" height="1287" alt="Sample evidence pack page two listing three fictional professional learning records for Avery Chen, with hours, standards and short reflections.">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-plum" id="why" aria-labelledby="why-heading">
+      <div class="wrap why-grid">
+        <div data-reveal>
+          <p class="eyebrow eyebrow-light">Why Sundowner?</p>
+          <h2 id="why-heading">Named for Darwin sunsets.</h2>
+          <p>The name nods to evening light in the Territory, and to Michelle’s Zimbabwean roots.</p>
+          <p class="why-tagline">Learn. Snap. Unwind.</p>
+        </div>
+        <div class="who-card" data-reveal>
+          <h3 id="who-heading">Who it’s for</h3>
+          <p>Registered teachers who want a clear personal record of their professional development — including classroom teachers, early childhood teachers, specialist teachers, school leaders, education support staff, and others who keep a PD log.</p>
+          <p>We’re starting with teachers in the Northern Territory. Support for other Australian settings is planned later. You set your own cycle and required hours, so the log can follow the requirements you need to meet.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" aria-labelledby="privacy-heading">
+      <div class="wrap privacy-block" data-reveal>
+        <p class="eyebrow">Privacy</p>
+        <h2 id="privacy-heading">Your account, stored in Australia.</h2>
+        <p>Your PD records and certificate files are stored with Supabase in Sydney. There are no ads in the app, and we do not sell your data. You can delete your account in the app, or <a href="https://sundownerpd.com/delete-account/">request deletion here</a>.</p>
+        <p>Some services run outside Australia. Account emails are sent by Resend, and the optional AI draft is processed by Anthropic in the United States, only when you ask for a draft. The <a href="https://sundownerpd.com/privacy/">privacy policy</a> sets out the details.</p>
+      </div>
+    </section>
+
+    <section class="cta-band" id="founding" aria-labelledby="founding-heading">
+      <div class="wrap cta-inner" data-reveal>
+        <p class="eyebrow eyebrow-light">Founding teachers</p>
+        <h2 id="founding-heading">Be one of our first 20 founding teachers and get your first year free.</h2>
+        <p>We’re inviting Australian teachers with an Android phone to try Sundowner PD and tell us what’s confusing or broken. Email us from the Gmail address you use on that phone, and we’ll send an invite.</p>
+        <p class="cta-fineprint">Free year starts when Sundowner PD launches on Google Play. Android testing now; iPhone later.</p>
+        <a class="btn btn-on-plum" href="mailto:support@sundownerpd.com?subject=Founding%20teacher%20spot&amp;body=Hello%2C%0D%0A%0D%0AI%27d%20like%20to%20claim%20a%20founding%20teacher%20spot.%0D%0A%0D%0AThe%20Gmail%20address%20on%20my%20Android%20phone%20is%3A%20%0D%0A">Claim a founding spot</a>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-heading">Straight answers.</h2>
+        </header>
+        <div class="faq" data-reveal>
+          <details open>
+            <summary>When will it be available?</summary>
+            <p>We’re inviting Android testers now, including our first 20 founding teachers. There isn’t a public launch date yet, and we won’t show store badges until the official listings are live. An iPhone version is planned for later.</p>
+          </details>
+          <details>
+            <summary>What does founding teacher mean?</summary>
+            <p>The first 20 Android testers who join get 12 months free once Sundowner PD launches on Google Play. We’ll confirm the details by email. To put your name down, email <a href="mailto:support@sundownerpd.com?subject=Founding%20teacher%20spot">support@sundownerpd.com</a> from the Gmail address you use on your Android phone.</p>
+          </details>
+          <details>
+            <summary>How do I become an Android tester?</summary>
+            <p>Email <a href="mailto:support@sundownerpd.com?subject=Founding%20teacher%20spot">support@sundownerpd.com</a> from the Gmail address you use on your Android phone, with the subject “Founding teacher spot”. We’ll send you an invite. The first 20 testers who join get 12 months free when the app launches.</p>
+          </details>
+          <details>
+            <summary>Does this replace my registration body?</summary>
+            <p>No. Sundowner PD is a personal log. It does not submit records for you, and it is not a registration, legal or tax service. Always check your own registration body’s current requirements.</p>
+          </details>
+          <details>
+            <summary>What’s in the evidence pack?</summary>
+            <p>A PDF of your log and reflections, plus a ZIP of your certificates with an index. You can keep it and share it yourself. The pack does not guarantee that a registration body will accept your evidence.</p>
+          </details>
+          <details>
+            <summary>What does the optional AI draft do?</summary>
+            <p>It can draft a short reflection from a certificate photo or your notes. You review and edit it before anything is saved. The draft must not invent hours or participation, but you should still check every detail. AI drafts stay off until you choose to use them.</p>
+          </details>
+          <details>
+            <summary>Where is my data stored?</summary>
+            <p>Your account, records and certificate files are stored in Australia, using Supabase in Sydney. Account emails are sent by Resend, and the optional AI draft is processed by Anthropic in the United States. See the <a href="https://sundownerpd.com/privacy/">privacy policy</a>.</p>
+          </details>
+          <details>
+            <summary>Is it only for Northern Territory teachers?</summary>
+            <p>We’re starting with Territory teachers, with other Australian settings planned later. You set your own cycle and required hours.</p>
+          </details>
+          <details>
+            <summary>Can I use it without AI?</summary>
+            <p>Yes. Logging, attachments, reflections you write yourself, progress tracking and the evidence pack all work without AI. The draft is optional.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand brand-footer" href="#top">
+        <img class="brand-mark" src="/img/logo.png" width="36" height="36" alt="">
+        <span class="brand-word">Sundowner PD</span>
+      </a>
+      <p class="footer-tagline">Learn. Snap. Unwind.</p>
+      <ul class="footer-social" aria-label="Sundowner PD on social media">
+        <li><a href="https://www.instagram.com/sundownerpd/">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@sundownerpd">TikTok</a></li>
+        <li><a href="https://www.youtube.com/@sundownerpd">YouTube</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61596513843941">Facebook</a></li>
+        <li><a href="https://x.com/SundownerPD">X</a></li>
+        <li><a href="https://www.linkedin.com/in/sundowner-pd-54aa6744b/">LinkedIn</a></li>
+      </ul>
+      <p class="footer-links">
+        <a href="https://sundownerpd.com/privacy/">Privacy policy</a>
+        <a href="https://sundownerpd.com/delete-account/">Delete your account</a>
+        <a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a>
+      </p>
+      <p class="footer-copy">© 2026 Sundowner PD · Australia. A personal professional-development log. Not a registration service.</p>
     </div>
-  </section>
-</main>
-<footer class="site-footer">
-  <p>&copy; 2026 Sundowner PD &middot; Australia</p>
-  <p>A personal professional-development log for registered teachers.</p>
-  <nav class="footer-social" aria-label="Sundowner PD on social media">
-    <a href="https://www.instagram.com/sundownerpd/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      <span class="visually-hidden">Sundowner PD on Instagram</span>
-    </a>
-    <a href="https://www.tiktok.com/@sundownerpd" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-      <span class="visually-hidden">Sundowner PD on TikTok</span>
-    </a>
-    <a href="https://www.youtube.com/@sundownerpd" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-      <span class="visually-hidden">Sundowner PD on YouTube</span>
-    </a>
-    <a href="https://www.facebook.com/profile.php?id=61596513843941" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      <span class="visually-hidden">Sundowner PD on Facebook</span>
-    </a>
-    <a href="https://x.com/SundownerPD" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
-      <span class="visually-hidden">Sundowner PD on X</span>
-    </a>
-    <a href="https://www.linkedin.com/in/sundowner-pd-54aa6744b/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-      <span class="visually-hidden">Sundowner PD on LinkedIn</span>
-    </a>
-  </nav>
-  <p class="footer-links"><a href="/privacy/">Privacy policy</a> &middot; <a href="/delete-account/">Delete your account</a></p>
-  <p class="footer-email"><a href="mailto:support@sundownerpd.com">support@sundownerpd.com</a></p>
-</footer>
+  </footer>
+
+  <script src="/script.js"></script>
 </body>
 </html>
