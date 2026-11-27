@@ -1,6 +1,17 @@
 (() => {
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // Logo / #top: always return to the very top, even if the hash is already #top
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      if (location.hash !== "#top") {
+        history.pushState(null, "", "#top");
+      }
+    });
+  });
+
   // Sticky header shadow, mobile nav
   const header = document.querySelector(".site-header");
   const toggle = document.querySelector(".nav-toggle");

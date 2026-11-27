@@ -78,6 +78,7 @@ button,a{font:inherit}
 
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
 main section,[id]{scroll-margin-top:calc(var(--header-h) + 14px)}
+#top{scroll-margin-top:0}
 .eyebrow{
   font-family:var(--sans);
   font-weight:600;
