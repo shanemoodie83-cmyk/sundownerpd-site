@@ -1,15 +1,15 @@
 /* Sundowner PD — public site. Local fonts only. */
 @font-face{
-  font-family:"Fraunces";
-  src:url("fonts/Fraunces.ttf") format("truetype");
-  font-weight:100 900;
+  font-family:"Source Serif 4";
+  src:url("fonts/SourceSerif4.ttf") format("truetype");
+  font-weight:200 900;
   font-style:normal;
   font-display:swap;
 }
 @font-face{
-  font-family:"Fraunces";
-  src:url("fonts/Fraunces-Italic.ttf") format("truetype");
-  font-weight:100 900;
+  font-family:"Source Serif 4";
+  src:url("fonts/SourceSerif4-Italic.ttf") format("truetype");
+  font-weight:200 900;
   font-style:italic;
   font-display:swap;
 }
@@ -46,7 +46,7 @@
   --radius:24px;
   --header-h:72px;
   --wrap:1160px;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 
@@ -90,8 +90,8 @@ button,a{font:inherit}
 
 h1,h2,h3{
   font-family:var(--serif);
-  font-weight:560;
-  font-variation-settings:"opsz" 72, "SOFT" 20, "WONK" 0;
+  font-weight:600;
+  font-variation-settings:"opsz" 60;
   color:var(--plum);
   letter-spacing:-0.02em;
   line-height:1.15;
@@ -121,7 +121,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
   font-family:var(--serif);
   font-weight:600;
   font-size:1.15rem;
-  font-variation-settings:"opsz" 28, "SOFT" 10, "WONK" 0;
+  font-variation-settings:"opsz" 28;
   letter-spacing:-0.01em;
 }
 .site-nav{display:flex;align-items:center;gap:4px 22px}
@@ -194,22 +194,22 @@ h3{font-size:1.25rem;margin:0 0 8px}
 }
 .wordmark{
   font-size:clamp(3rem,6.2vw,4.6rem);
-  font-variation-settings:"opsz" 96, "SOFT" 28, "WONK" 0;
+  font-variation-settings:"opsz" 60;
   margin:0 0 8px;
 }
 .tagline{
   font-family:var(--serif);
   font-style:italic;
   font-weight:450;
-  font-variation-settings:"opsz" 28, "SOFT" 40, "WONK" 1;
+  font-variation-settings:"opsz" 28;
   font-size:clamp(1.35rem,2.4vw,1.85rem);
   color:var(--orange);
   margin:0 0 14px;
 }
 .hero-sub{
   font-family:var(--serif);
-  font-weight:560;
-  font-variation-settings:"opsz" 28, "SOFT" 18, "WONK" 0;
+  font-weight:600;
+  font-variation-settings:"opsz" 28;
   font-size:clamp(1.15rem,2vw,1.35rem);
   line-height:1.35;
   letter-spacing:-0.015em;
@@ -225,8 +225,8 @@ h3{font-size:1.25rem;margin:0 0 8px}
 }
 .offer-headline{
   font-family:var(--serif);
-  font-weight:560;
-  font-variation-settings:"opsz" 36, "SOFT" 24, "WONK" 0;
+  font-weight:600;
+  font-variation-settings:"opsz" 36;
   font-size:clamp(1.28rem,2.3vw,1.6rem);
   line-height:1.28;
   letter-spacing:-0.02em;
@@ -293,7 +293,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
   box-shadow:var(--shadow-soft);
 }
 .trust-label{
-  display:block;font-family:var(--serif);font-weight:560;
+  display:block;font-family:var(--serif);font-weight:600;
   font-size:1.15rem;color:var(--plum);margin-bottom:4px;
   letter-spacing:-0.01em;
 }
@@ -319,7 +319,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
 .step-num{
   display:block;
   font-family:var(--serif);
-  font-variation-settings:"opsz" 24, "SOFT" 0, "WONK" 0;
+  font-variation-settings:"opsz" 24;
   color:var(--gold);
   font-weight:600;
   font-size:1.15rem;
@@ -354,7 +354,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
   margin-bottom:6px;
 }
 .tour-item-title{
-  display:block;font-family:var(--serif);font-weight:560;
+  display:block;font-family:var(--serif);font-weight:600;
   font-size:1.2rem;color:var(--plum);letter-spacing:-0.015em;
   margin-bottom:6px;
 }
@@ -369,7 +369,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
   border-radius:26px;
 }
 .phone-placeholder strong{
-  font-family:var(--serif);font-size:1.35rem;font-weight:560;
+  font-family:var(--serif);font-size:1.35rem;font-weight:600;
   display:block;margin-bottom:10px;
 }
 .phone-placeholder span.needed{
@@ -408,7 +408,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
   text-align:center;
 }
 .ring-number{
-  font-family:var(--serif);font-weight:560;color:var(--plum);
+  font-family:var(--serif);font-weight:600;color:var(--plum);
   font-size:2.4rem;letter-spacing:-0.03em;line-height:1;
 }
 .ring-of{display:block;font-size:.95rem;font-family:var(--sans);font-weight:400;color:var(--ink-soft);margin-top:8px;letter-spacing:0}
@@ -532,8 +532,8 @@ h3{font-size:1.25rem;margin:0 0 8px}
 .founder-photo-label{
   margin:0;
   font-family:var(--serif);
-  font-weight:560;
-  font-variation-settings:"opsz" 28, "SOFT" 20, "WONK" 0;
+  font-weight:600;
+  font-variation-settings:"opsz" 28;
   font-size:clamp(1.35rem,2.2vw,1.7rem);
   line-height:1.25;
   letter-spacing:-0.02em;
@@ -543,7 +543,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
 .founder-role{
   font-family:var(--serif);
   font-style:italic;
-  font-variation-settings:"opsz" 20, "SOFT" 40, "WONK" 1;
+  font-variation-settings:"opsz" 20;
   font-size:1.15rem;
   color:var(--plum);
   margin:0 0 16px;
@@ -563,8 +563,8 @@ h3{font-size:1.25rem;margin:0 0 8px}
 .pull-quote{
   font-family:var(--serif);
   font-style:italic;
-  font-weight:560;
-  font-variation-settings:"opsz" 36, "SOFT" 40, "WONK" 1;
+  font-weight:600;
+  font-variation-settings:"opsz" 36;
   font-size:clamp(1.45rem,2.4vw,1.85rem);
   line-height:1.3;
   letter-spacing:-0.02em;
@@ -601,7 +601,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
   font-family:var(--serif)!important;
   font-style:italic;
   font-weight:450;
-  font-variation-settings:"opsz" 28, "SOFT" 40, "WONK" 1;
+  font-variation-settings:"opsz" 28;
   font-size:clamp(1.2rem,2.2vw,1.45rem)!important;
   line-height:1.4;
   color:var(--gold)!important;
@@ -620,7 +620,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
 .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
 .why-tagline{
   font-family:var(--serif);font-style:italic;
-  font-variation-settings:"opsz" 28, "SOFT" 40, "WONK" 1;
+  font-variation-settings:"opsz" 28;
   font-size:1.6rem;color:var(--gold)!important;margin-top:20px;
 }
 .who-card{
@@ -708,7 +708,7 @@ h3{font-size:1.25rem;margin:0 0 8px}
 .brand-footer .brand-word{color:var(--ivory)}
 .footer-tagline{
   font-family:var(--serif);font-style:italic;
-  font-variation-settings:"opsz" 20, "SOFT" 40, "WONK" 1;
+  font-variation-settings:"opsz" 20;
   color:var(--gold);margin:0 0 24px;
 }
 .footer-social{
